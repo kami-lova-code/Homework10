@@ -46,7 +46,7 @@ public class Main {
             outputArray2[k] = inputArray2[k] * 0.13;
         }
 
-            System.out.println("Входной массив 2 (Выплаты) " + Arrays.toString(inputArray2));
+            System.out.println("Входной массив 2 (выплаты): " + Arrays.toString(inputArray2));
             System.out.println("Выходной массив 2 (налог 13%): " + Arrays.toString(outputArray2));
 
 
@@ -66,13 +66,13 @@ public class Main {
 
 
             System.out.println(" Входной массив 3 (бонусы) : " + Arrays.toString(inputArray3));
-            System.out.println(" Выходноц массив 3 (флаги > 5000): " + Arrays.toString(outputArray3));
+            System.out.println(" Выходной массив 3 (флаги > 5000): " + Arrays.toString(outputArray3));
 
 
 
 
 
-        int[] inputArray4 = {3000, 9000, -2500, 1500, -3300};
+        int[] inputArray4 = {3000, 9000, -2500, 1500, 3300};
 
         boolean[] outputArray4 = new boolean[1];
 
@@ -87,7 +87,7 @@ public class Main {
         }
 
             System.out.println("Входной массив 4 (Баланс): " + Arrays.toString(inputArray4));
-            System.out.println("Выходной массив4(нет просрочек): " + Arrays.toString(outputArray4));
+            System.out.println("Выходной массив4 (нет просрочек): " + Arrays.toString(outputArray4));
 
 
 
