@@ -32,7 +32,7 @@ public class Main {
             outputArray1[3] = average;
         }
 
-            System.out.println("Входной массив(Выплаты) " + Arrays.toString(inputArray1));
+            System.out.println("Входной массив (выплаты): " + Arrays.toString(inputArray1));
             System.out.println("Выходной массив[сумма,максимум,минимум,среднее]" + Arrays.toString(outputArray1));
 
 
@@ -65,7 +65,7 @@ public class Main {
 
 
 
-            System.out.println(" Входной массив 3 (бонусы) : " + Arrays.toString(inputArray3));
+            System.out.println(" Входной массив 3 (бонусы): " + Arrays.toString(inputArray3));
             System.out.println(" Выходной массив 3 (флаги > 5000): " + Arrays.toString(outputArray3));
 
 
@@ -87,7 +87,7 @@ public class Main {
         }
 
             System.out.println("Входной массив 4 (баланс): " + Arrays.toString(inputArray4));
-            System.out.println("Выходной массив4 (нет просрочек): " + Arrays.toString(outputArray4));
+            System.out.println("Выходной массив 4 (нет просрочек): " + Arrays.toString(outputArray4));
 
 
 
@@ -101,15 +101,15 @@ public class Main {
         int profitableMonthsCount = 0;
 
 
-        for (int value : inputArray5) {
-            sumOne += value;
-            if (value > maxOne) {
-                maxOne = value;
+        for (int profit : inputArray5) {
+            sumOne += profit;
+            if (profit > maxOne) {
+                maxOne = profit;
             }
-            if (value < minOne) {
-                minOne = value;
+            if (profit < minOne) {
+                minOne = profit;
             }
-            if (value > 0) {
+            if (profit > 0) {
                 profitableMonthsCount++;
             }
         }
