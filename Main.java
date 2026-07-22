@@ -86,7 +86,7 @@ public class Main {
             }
         }
 
-            System.out.println("Входной массив 4 (Баланс): " + Arrays.toString(inputArray4));
+            System.out.println("Входной массив 4 (баланс): " + Arrays.toString(inputArray4));
             System.out.println("Выходной массив4 (нет просрочек): " + Arrays.toString(outputArray4));
 
 
