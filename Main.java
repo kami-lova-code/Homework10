@@ -15,11 +15,17 @@ public class Main {
             if (profit > max) max = profit;
             if (profit < min) min = profit;
 
+            int index1 = 0;
+            outputArray1[index1] = 0;
 
-            outputArray1[0] = sum;
-            outputArray1[1] = max;
-            outputArray1[2] = min;
-            outputArray1[3] = sum / inputArray1.length;
+            outputArray1[index1] = sum;
+            index1 ++;
+            outputArray1[index1] = max;
+            index1 ++;
+            outputArray1[index1] = min;
+            index1 ++;
+            outputArray1[index1] = sum / inputArray1.length;
+
         }
 
         System.out.println("Входной массив (выплаты): " + Arrays.toString(inputArray1));
