@@ -14,9 +14,9 @@ public class Main {
             sum = sum + profit;
             if (profit > max) max = profit;
             if (profit < min) min = profit;
+        }
 
-            int index1 = 0;
-            outputArray1[index1] = 0;
+        int index1 = 0;
 
             outputArray1[index1] = sum;
             index1 ++;
@@ -26,7 +26,7 @@ public class Main {
             index1 ++;
             outputArray1[index1] = sum / inputArray1.length;
 
-        }
+
 
         System.out.println("Входной массив (выплаты): " + Arrays.toString(inputArray1));
         System.out.println("Выходной массив[сумма,максимум,минимум,среднее]" + Arrays.toString(outputArray1));
