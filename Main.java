@@ -10,137 +10,99 @@ public class Main {
         double max = inputArray1[0];
         double min = inputArray1[0];
 
-        for (int i = 0; i < inputArray1.length; i++) {
-
-            sum += inputArray1[i];
-
-            if (inputArray1[i] > max) {
-                max = inputArray1[i];
-            }
-
-            if (inputArray1[i] < min) {
-                min = inputArray1[i];
-            }
-
-
-            double average = sum / inputArray1.length;
-
-
-            outputArray1[0] = sum;
-            outputArray1[1] = max;
-            outputArray1[2] = min;
-            outputArray1[3] = average;
+        for (int value  : inputArray1) {
+            sum = sum + value;
+            if (value > max) max = value;
+            if (value < min) min = value;
         }
 
-            System.out.println("Входной массив(Выплаты) " + Arrays.toString(inputArray1));
-            System.out.println("Выходной массив[сумма,максимум,минимум,среднее]" + Arrays.toString(outputArray1));
+        int index1 = 0;
 
+            outputArray1[index1] = sum;
+            index1 ++;
+            outputArray1[index1] = max;
+            index1 ++;
+            outputArray1[index1] = min;
+            index1 ++;
+            outputArray1[index1] = sum / inputArray1.length;
+
+
+
+        System.out.println("Входной массив (выплаты): " + Arrays.toString(inputArray1));
+        System.out.println("Выходной массив[сумма,максимум,минимум,среднее]" + Arrays.toString(outputArray1));
 
 
         int[] inputArray2 = {47000, 18000, 34000, 57000, 36000};
 
         double[] outputArray2 = new double[inputArray2.length];
 
-        for (int k = 0; k < inputArray2.length; k++) {
+        int index2 = 0;
 
-            outputArray2[k] = inputArray2[k] * 0.13;
+        for (int taxes : inputArray2) {
+            outputArray2[index2] = taxes * 0.13;
+            index2++;
         }
 
-            System.out.println("Входной массив 2 (Выплаты) " + Arrays.toString(inputArray2));
-            System.out.println("Выходной массив 2 (налог 13%): " + Arrays.toString(outputArray2));
-
+        System.out.println("Входной массив 2 (выплаты): " + Arrays.toString(inputArray2));
+        System.out.println("Выходной массив 2 (налог 13%): " + Arrays.toString(outputArray2));
 
 
         int[] inputArray3 = {1000, 6000, 7000, 2000, 4000};
 
         boolean[] outputArray3 = new boolean[inputArray3.length];
 
-        for (int b = 0; b < inputArray3.length; b++) {
-            if (inputArray3[b] > 5000) {
-                outputArray3[b] = true;
-            } else {
-                outputArray3[b] = false;
-            }
+        int index3 = 0;
+
+        for (int limit : inputArray3) {
+            outputArray3[index3] = limit > 5000;
+            index3++;
         }
 
+        System.out.println(" Входной массив 3 (бонусы): " + Arrays.toString(inputArray3));
+        System.out.println(" Выходной массив 3 (флаги > 5000): " + Arrays.toString(outputArray3));
 
 
-            System.out.println(" Входной массив 3 (бонусы) : " + Arrays.toString(inputArray3));
-            System.out.println(" Выходноц массив 3 (флаги > 5000): " + Arrays.toString(outputArray3));
-
-
-
-
-
-        int[] inputArray4 = {3000, 9000, -2500, 1500, -3300};
+        int[] inputArray4 = {3000, 9000, -2500, 1500, 3300};
 
         boolean[] outputArray4 = new boolean[1];
 
-        outputArray4[0] = true;
+        boolean isValid = true;
 
-        for (int j = 0; j < inputArray4.length; j++) {
-            if (inputArray4[j] < 0) {
-                outputArray4[0] = false;
+        for (int balance : inputArray4) {
+            if (balance < 0) {
+                isValid = false;
                 break;
 
             }
         }
 
-            System.out.println("Входной массив 4 (Баланс): " + Arrays.toString(inputArray4));
-            System.out.println("Выходной массив4(нет просрочек): " + Arrays.toString(outputArray4));
+        int index4 = 0;
+        outputArray4[index4] = isValid;
 
 
+        System.out.println("Входной массив 4 (баланс): " + Arrays.toString(inputArray4));
+        System.out.println("Выходной массив 4 (нет просрочек): " + Arrays.toString(outputArray4));
 
 
         int[] inputArray5 = {15000, -18000, 0, 53000, 37000};
 
+        int[] outputArray5 = new int[1];
 
-        float sumOne = 0;
-        float maxOne = inputArray5[0];
-        float minOne = inputArray5[0];
-        int profitableMonthsCount = 0;
+        int index5 = 0;
 
 
-        for (int value : inputArray5) {
-            sumOne += value;
-            if (value > maxOne) {
-                maxOne = value;
-            }
-            if (value < minOne) {
-                minOne = value;
-            }
-            if (value > 0) {
-                profitableMonthsCount++;
+        for (int income : inputArray5) {
+            if (income > 0) {
+                index5++;
             }
         }
-        float averageOne = sumOne / inputArray5.length;
+        outputArray5[0] = index5;
 
-        float[] taxes = new float[inputArray5.length];
-        int index = 0;
-        for (int value : inputArray5) {
-            if (value > 0) {
-                taxes[index] = Math.round(value * 0.13f);
-            } else {
-                taxes[index] = 0.0f;
-            }
-            index++;
-        }
+        System.out.println("inputArray5:  " + Arrays.toString(inputArray5));
+        System.out.println("outputArray5 (Кол-во месяцев): " + Arrays.toString(outputArray5));
+    }
+}
 
-
-                        float[] outputArray5 = new float[5];
-                        outputArray5[0] = sumOne;
-                        outputArray5[1] = maxOne;
-                        outputArray5[2] = minOne;
-                        outputArray5[3] = averageOne;
-                        outputArray5[4] = profitableMonthsCount;
-
-                        System.out.println("Входной массив 5 (прибыль) : " + Arrays.toString(inputArray5));
-                        System.out.println("Налоги 13 % по месяцам(через for each : " + Arrays.toString(taxes));
-                        System.out.println("Выходной массив 5 [Сумма,Макс,Мин,Среднее,Количество прибыльных]:" + Arrays.toString(outputArray5));
-
-
-                    }
-                }
 
 
 
