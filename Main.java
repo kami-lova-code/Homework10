@@ -10,10 +10,10 @@ public class Main {
         double max = inputArray1[0];
         double min = inputArray1[0];
 
-        for (int profit : inputArray1) {
-            sum = sum + profit;
-            if (profit > max) max = profit;
-            if (profit < min) min = profit;
+        for (int value  : inputArray1) {
+            sum = sum + value;
+            if (value > max) max = value;
+            if (value < min) min = value;
         }
 
         int index1 = 0;
